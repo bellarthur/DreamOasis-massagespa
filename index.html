@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dream Oasis Massage Spa</title>
+    <meta name="description"
+        content="Dream Oasis Massage Spa — Swedish, Erotic, Deep Tissue, Nuru, Thai massage & Skin Care Therapy. Open daily 7:00–22:00." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- ===== Top Bar ===== -->
+    <header class="topbar">
+        <div class="container flex between center-v">
+            <a href="#home" class="brand">
+                <span class="logo">✨</span>
+                <span class="brand-text">Dream Oasis <small>Massage Spa</small></span>
+            </a>
+            <nav id="nav" class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#therapists">Therapists</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#book">Book</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button id="menuBtn" class="menu-btn" aria-label="Open Menu" aria-expanded="false">☰</button>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1>Welcome to <span>Dream Oasis</span></h1>
+            <p>Rejuvenate your body, calm your mind, and glow from within.</p>
+            <div class="hero-cta">
+                <a href="#services" class="btn btn-light">Explore Services</a>
+                <a href="#book" class="btn btn-primary">Book Now</a>
+            </div>
+            <p class="hours">Open Daily • 7:00–22:00</p>
+            <p id="established" class="established">Established …</p>
+        </div>
+        <div class="slides">
+            <img src="https://images.unsplash.com/photo-1556228453-efd1a8e5c5f8?q=80&w=1600&auto=format&fit=crop"
+                alt="Spa stones" />
+            <img src="https://images.unsplash.com/photo-1552693673-1bf958298935?q=80&w=1600&auto=format&fit=crop"
+                alt="Massage room" />
+            <img src="https://images.unsplash.com/photo-1600427615282-0287a0a12fda?q=80&w=1600&auto=format&fit=crop"
+                alt="Aromatherapy" />
+        </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+        <div class="container grid two">
+            <div>
+                <h2>About Dream Oasis</h2>
+                <p>At Dream Oasis Massage Spa, we blend traditional techniques with modern wellness to deliver a truly
+                    personalized experience. Our certified therapists craft each session around your goals—relaxation,
+                    pain relief, or radiant skin.</p>
+                <ul class="checks">
+                    <li>Comfort-first, private treatment rooms</li>
+                    <li>Premium organic oils & skincare</li>
+                    <li>Hygiene-focused & professional standards</li>
+                </ul>
+            </div>
+            <div class="img-stack">
+                <img class="stack-1"
+                    src="https://images.unsplash.com/photo-1554131258-d4a54b4761cf?q=80&w=1200&auto=format&fit=crop"
+                    alt="Towels and candles" />
+                <img class="stack-2"
+                    src="https://images.unsplash.com/photo-1585238342028-4bbc0cde0b0e?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa flowers" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" class="section alt">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="sub">Tap a service to learn more.</p>
+
+            <div class="service-tabs" role="tablist">
+                <button class="tab active" data-tab="swedish" role="tab">Swedish Massage</button>
+                <button class="tab" data-tab="erotic" role="tab">Erotic Massage</button>
+                <button class="tab" data-tab="deep" role="tab">Deep Tissue</button>
+                <button class="tab" data-tab="nuru" role="tab">Nuru Massage</button>
+                <button class="tab" data-tab="thai" role="tab">Thai Massage</button>
+                <button class="tab" data-tab="skin" role="tab">Skin Care Therapy</button>
+            </div>
+
+            <div class="tab-panels">
+                <article id="tab-swedish" class="tab-panel active" role="tabpanel">
+                    <h3>Swedish Massage</h3>
+                    <p>Gentle, flowing strokes to enhance circulation, release tension, and relax the body from head to
+                        toe.</p>
+                    <ul class="chips">
+                        <li>60 min</li>
+                        <li>90 min</li>
+                        <li>Hot stones add‑on</li>
+                    </ul>
+                </article>
+                <article id="tab-erotic" class="tab-panel" role="tabpanel">
+                    <h3>Erotic Massage</h3>
+                    <p>A sensual, non-explicit relaxation experience focused on soothing touch, warm oils, and ambiance
+                        to deepen relaxation and body awareness. Professional boundaries and consent are always
+                        respected.</p>
+                    <ul class="chips">
+                        <li>60 min</li>
+                        <li>Aromatherapy</li>
+                        <li>Candlelight ambiance</li>
+                    </ul>
+                </article>
+                <article id="tab-deep" class="tab-panel" role="tabpanel">
+                    <h3>Deep Tissue Massage</h3>
+                    <p>Targeted pressure to relieve chronic tension and knots, enhance mobility, and support recovery.
+                    </p>
+                    <ul class="chips">
+                        <li>60 min</li>
+                        <li>Sports focus</li>
+                        <li>Trigger point</li>
+                    </ul>
+                </article>
+                <article id="tab-nuru" class="tab-panel" role="tabpanel">
+                    <h3>Nuru Massage</h3>
+                    <p>Full‑body, glide‑based technique using rich, skin‑safe gels for heightened relaxation and smooth,
+                        flowing movements. Conducted with discretion and professionalism.</p>
+                    <ul class="chips">
+                        <li>60 min</li>
+                        <li>Warm towel finish</li>
+                        <li>Private suite</li>
+                    </ul>
+                </article>
+                <article id="tab-thai" class="tab-panel" role="tabpanel">
+                    <h3>Thai Massage</h3>
+                    <p>Stretching and pressure along energy lines to improve flexibility and restore balance—often
+                        called "lazy yoga".</p>
+                    <ul class="chips">
+                        <li>60 min</li>
+                        <li>Floor mat</li>
+                        <li>Gentle or firm</li>
+                    </ul>
+                </article>
+                <article id="tab-skin" class="tab-panel" role="tabpanel">
+                    <h3>Skin Care Therapy</h3>
+                    <p>Custom facials and gentle exfoliation to brighten, hydrate, and protect your skin—finished with
+                        SPF and glow serum.</p>
+                    <ul class="chips">
+                        <li>Classic facial</li>
+                        <li>Hydrating facial</li>
+                        <li>LED add‑on</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="prices grid three">
+                <div class="price card">
+                    <h4>60 Min Session</h4>
+                    <p class="big">$80</p>
+                    <p>Any massage style • Add‑ons available</p>
+                </div>
+                <div class="price card">
+                    <h4>90 Min Session</h4>
+                    <p class="big">$110</p>
+                    <p>Deeper relaxation • Extended work</p>
+                </div>
+                <div class="price card">
+                    <h4>Skin Care</h4>
+                    <p class="big">$80</p>
+                    <p>Custom facial • 60 min</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Therapists ===== -->
+    <section id="therapists" class="section">
+        <div class="container">
+            <h2>Meet Our Therapists</h2>
+            <p class="sub">Professionally trained, friendly, and passionate about your well‑being.</p>
+            <div class="grid four cards hover-raise">
+                <figure class="therapist card">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop"
+                        alt="Therapist 1" />
+                    <figcaption>
+                        <h4>Amara</h4>
+                        <small>Swedish • Skin Care</small>
+                    </figcaption>
+                </figure>
+                <figure class="therapist card">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop"
+                        alt="Therapist 2" />
+                    <figcaption>
+                        <h4>Lina</h4>
+                        <small>Nuru • Deep Tissue</small>
+                    </figcaption>
+                </figure>
+                <figure class="therapist card">
+                    <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800&auto=format&fit=crop"
+                        alt="Therapist 3" />
+                    <figcaption>
+                        <h4>Maya</h4>
+                        <small>Thai • Swedish</small>
+                    </figcaption>
+                </figure>
+                <figure class="therapist card">
+                    <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?q=80&w=800&auto=format&fit=crop"
+                        alt="Therapist 4" />
+                    <figcaption>
+                        <h4>Zoe</h4>
+                        <small>Deep Tissue • Thai</small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Gallery ===== -->
+    <section id="gallery" class="section alt">
+        <div class="container">
+            <h2>Spa Gallery</h2>
+            <div class="masonry">
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1519824145371-296894a0daa9?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 1" />
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 2" />
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 3" />
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1561212044-bac5ef688a07?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 4" />
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 5" />
+                <img class="zoom"
+                    src="https://images.unsplash.com/photo-1554311887-6b0a69a6a13a?q=80&w=1200&auto=format&fit=crop"
+                    alt="Spa 6" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Booking ===== -->
+    <section id="book" class="section">
+        <div class="container">
+            <h2>Book an Appointment</h2>
+            <p class="sub">Pick your service, therapist, date and time. We'll confirm instantly.</p>
+
+            <form id="bookingForm" class="form card">
+                <div class="grid two">
+                    <label>Full Name
+                        <input type="text" name="name" placeholder="Your name" required />
+                    </label>
+                    <label>Phone / WhatsApp
+                        <input type="tel" name="phone" placeholder="e.g. +233 xxx xxx xxx" required />
+                    </label>
+                </div>
+                <div class="grid two">
+                    <label>Service
+                        <select name="service" required>
+                            <option value="">Select a service</option>
+                            <option>Swedish Massage</option>
+                            <option>Erotic Massage</option>
+                            <option>Deep Tissue Massage</option>
+                            <option>Nuru Massage</option>
+                            <option>Thai Massage</option>
+                            <option>Skin Care Therapy</option>
+                        </select>
+                    </label>
+                    <label>Preferred Therapist
+                        <select name="therapist">
+                            <option>Any available</option>
+                            <option>Amara</option>
+                            <option>Lina</option>
+                            <option>Maya</option>
+                            <option>Zoe</option>
+                        </select>
+                    </label>
+                </div>
+                <div class="grid three">
+                    <label>Date
+                        <input type="date" name="date" required />
+                    </label>
+                    <label>Time
+                        <input type="time" name="time" required min="07:00" max="22:00" />
+                    </label>
+                    <label>Duration
+                        <select name="duration" required>
+                            <option>60 minutes</option>
+                            <option>90 minutes</option>
+                        </select>
+                    </label>
+                </div>
+                <label>Notes (optional)
+                    <textarea name="notes" rows="3" placeholder="Anything you'd like us to know"></textarea>
+                </label>
+
+                <div class="form-actions">
+                    <button class="btn btn-primary" type="submit">Confirm Booking</button>
+                    <button class="btn" type="reset">Reset</button>
+                </div>
+            </form>
+
+            <div class="card translucent" id="bookingsCard" hidden>
+                <h3>Upcoming Bookings</h3>
+                <div id="bookingList" class="booking-list"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section alt">
+        <div class="container grid two">
+            <div>
+                <h2>Contact & Hours</h2>
+                <p><strong>Opening Hours:</strong> Monday – Sunday, 7:00 – 22:00</p>
+                <p><strong>Phone:</strong> +233 00 000 0000</p>
+                <p><strong>Email:</strong> hello@dreamoasis.example</p>
+                <p><strong>Address:</strong> 123 Serenity Lane, Accra</p>
+                <div class="badges">
+                    <span class="badge">Hygiene Certified</span>
+                    <span class="badge">Pro Therapists</span>
+                    <span class="badge">Private Suites</span>
+                </div>
+            </div>
+            <div class="map card">
+                <iframe title="Map placeholder" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-0.25%2C5.45%2C-0.05%2C5.65&layer=mapnik"
+                    style="border:0;width:100%;height:280px"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container between center-v">
+            <p>© <span id="year"></span> Dream Oasis Massage Spa • Open Daily 7:00–22:00</p>
+            <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+        </div>
+    </footer>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <!-- Modal -->
+    <dialog id="modal" class="modal">
+        <div class="modal-content card">
+            <button id="modalClose" class="icon-btn" aria-label="Close">✕</button>
+            <div id="modalBody"></div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
